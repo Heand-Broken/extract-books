@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Extract Books — web pages to a local bookshelf"
+  },
+  "extDesc": {
+    "message": "Capture Book metadata from any page into a local bookshelf. Export CSV, Markdown or BibTeX. No account, no uploads."
+  },
+  "actionTitle": {
+    "message": "Open Extract Books"
+  },
+  "cmdOpen": {
+    "message": "Open the Extract Books side panel"
+  }
+}

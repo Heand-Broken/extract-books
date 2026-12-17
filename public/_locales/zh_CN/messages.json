@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "拾书 Extract — 图书元数据变本地书架"
+  },
+  "extDesc": {
+    "message": "从任意图书页采集 schema.org/Book、ISBN、作者、出版社等元数据，本地成架，导出 CSV / Markdown / BibTeX。无账号、不上传、不猜测。"
+  },
+  "actionTitle": {
+    "message": "打开拾书 Extract"
+  },
+  "cmdOpen": {
+    "message": "打开拾书 Extract 侧边栏"
+  }
+}
